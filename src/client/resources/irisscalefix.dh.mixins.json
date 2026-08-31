@@ -1,0 +1,12 @@
+{
+	"required": false,
+	"minVersion": "0.8",
+	"package": "dev.irisscalefix.mixin.dh",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"MixinDHCompatInternal"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "dev.irisscalefix.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"MixinRenderTargets",
+		"MixinGlFramebuffer"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

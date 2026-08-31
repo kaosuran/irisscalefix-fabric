@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "irisscalefix",
+	"version": "${version}",
+	"name": "Window Resize Fix (Iris & Distant Horizons)",
+	"description": "Fixes Iris depth-buffer artifacts and Distant Horizons breaking when the window is resized while shaders are active. Fabric port of the NeoForge-only mod by aimZG (github.com/Zolo101/RenderScale/issues/59).",
+	"authors": [
+		"aimZG (original NeoForge mod)"
+	],
+	"contact": {
+		"issues": "https://github.com/Zolo101/RenderScale/issues/59"
+	},
+	"license": "MIT",
+	"icon": "assets/irisscalefix/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.irisscalefix.IrisScaleFixClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "irisscalefix.client.mixins.json",
+			"environment": "client"
+		},
+		{
+			"config": "irisscalefix.dh.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=21",
+		"iris": "*"
+	}
+}
